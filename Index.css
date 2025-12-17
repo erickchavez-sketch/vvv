@@ -1,0 +1,102 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #030404;
+    margin: 0;
+    padding: 0;
+}
+
+.contenedor {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 30px #fdd935d9;
+}
+
+.e{
+    background-color: #ffe11e;
+    width: 100%;
+    padding: 15px 0; 
+    margin: 0;
+}
+
+.e h1 {
+    text-align: center;
+    color: #1a1a1a;
+    margin-bottom: 25px;
+    font-size: 2.2em;
+}
+
+.section {
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.section i {
+    font-size: 24px;
+    color: #1e90ff;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+.section h3 {
+    display: inline-block;
+    font-size: 1.4em;
+    margin: 10px 0 15px 0;
+    color: #333333;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #333;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-size: 1em;
+    box-sizing: border-box;
+    box-shadow: 10px 10px 10px #9ac3ec;
+}
+
+textarea {
+    resize: vertical;
+}
+
+
+#enviar {
+    display: block;
+    width: 100%;
+    padding: 12px 0;
+    background-color: #1e90ff;
+    color: white;
+    font-size: 1.2em;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#enviar:hover {
+    background-color: #104e8b;
+    transform: scale(1.05);
+}
+
+
+hr {
+    border: 0;
+    height: 2px;
+    background-color: #1e90ff;
+    margin: 20px 0;
+}
